@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T20:35:15.255956-05:00",
+  "updated_at": "2026-12-08T23:02:15.830395-05:00",
   "errors": {
-    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=AfXjZvdfW8a8l-BtjH1x-du]",
+    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=AQjnAJ1BoKAiTCCQaa_A3ya]",
     "meli": "Meli refresh fallo 400: invalid_grant — Error validating grant. Your authorization code or refresh token may be expired or it was already used",
     "amazon": "Amazon Orders API: [{'code': 'Unauthorized', 'message': 'Access to requested resource is denied.', 'details': 'The LWA secret token you provided has expired.'}]"
   },
@@ -41,9 +41,9 @@
       "monto": 0
     },
     "no_despachadas": {
-      "ordenes": 695,
-      "monto": 99090348,
-      "tasa": 0.315,
+      "ordenes": 696,
+      "monto": 99218148,
+      "tasa": 0.3154,
       "por_canal": [
         {
           "canal": "431735767041",
@@ -52,8 +52,8 @@
         },
         {
           "canal": "5690175",
-          "ordenes": 164,
-          "monto": 21187100.0
+          "ordenes": 165,
+          "monto": 21314900.0
         },
         {
           "canal": "shopify_draft_order",

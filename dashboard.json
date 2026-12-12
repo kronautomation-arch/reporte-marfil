@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-11T04:35:50.876829-05:00",
+  "updated_at": "2026-12-12T01:23:55.934271-05:00",
   "errors": {
-    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=A95g_dsOFQvdvNoTmBaKVmn]",
+    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=AK4crdrZ9_5lr-5fRiKRjyF]",
     "meli": "Meli refresh fallo 400: invalid_grant — Error validating grant. Your authorization code or refresh token may be expired or it was already used",
     "amazon": "Amazon Orders API: [{'code': 'Unauthorized', 'message': 'Access to requested resource is denied.', 'details': 'The LWA secret token you provided has expired.'}]"
   },
   "config": {
     "costo_unitario_gafa": 30000.0,
-    "pct_devoluciones": 0.05912438040100129,
+    "pct_devoluciones": 0.05993363523507024,
     "ventas_fuente_primaria": "shopify"
   },
   "devoluciones": {
-    "monto_ytd": 16067000,
-    "ordenes_ytd": 165,
-    "tasa_por_monto": 0.0591,
-    "tasa_por_ordenes": 0.0762
+    "monto_ytd": 16346800,
+    "ordenes_ytd": 166,
+    "tasa_por_monto": 0.0599,
+    "tasa_por_ordenes": 0.0764
   },
   "shopify": {
-    "ventas_brutas_ytd": 256328300,
-    "ventas_netas_ytd": 236183560,
-    "descuentos_ytd": 20174740,
-    "unidades_ytd": 2222,
-    "ordenes_ytd": 1511,
+    "ventas_brutas_ytd": 256048500,
+    "ventas_netas_ytd": 236033660,
+    "descuentos_ytd": 20044840,
+    "unidades_ytd": 2220,
+    "ordenes_ytd": 1510,
     "cash_flow": {
-      "cod_neto": 138210870,
-      "cod_bruto": 150672700,
-      "cod_ordenes": 1064,
+      "cod_neto": 138060970,
+      "cod_bruto": 150392900,
+      "cod_ordenes": 1063,
       "prepago_neto": 97972690,
       "prepago_bruto": 105655600,
       "prepago_ordenes": 447,
-      "cod_pct": 0.5852,
-      "prepago_pct": 0.4148
+      "cod_pct": 0.5849,
+      "prepago_pct": 0.4151
     },
     "canceladas": {
       "ordenes": 103,
@@ -41,29 +41,29 @@
       "monto": 0
     },
     "no_despachadas": {
-      "ordenes": 726,
-      "monto": 102950848,
-      "tasa": 0.3245,
+      "ordenes": 737,
+      "monto": 104589548,
+      "tasa": 0.328,
       "por_canal": [
         {
           "canal": "431735767041",
-          "ordenes": 398,
-          "monto": 57519948.0
+          "ordenes": 406,
+          "monto": 58519148.0
         },
         {
           "canal": "5690175",
-          "ordenes": 170,
-          "monto": 21930200.0
+          "ordenes": 171,
+          "monto": 22050100.0
         },
         {
           "canal": "shopify_draft_order",
-          "ordenes": 74,
-          "monto": 12030900.0
+          "ordenes": 75,
+          "monto": 12310700.0
         },
         {
           "canal": "web",
-          "ordenes": 84,
-          "monto": 11469800.0
+          "ordenes": 85,
+          "monto": 11709600.0
         }
       ]
     },
@@ -130,8 +130,8 @@
       },
       {
         "nombre": "GAFAS DE SOL MARFIL TAURUS NEGRO AZUL",
-        "unidades": 22,
-        "ventas": 3077800.0,
+        "unidades": 21,
+        "ventas": 2937900.0,
         "vendor": "MM"
       },
       {
@@ -215,16 +215,16 @@
         "title": "Gafas de Sol Orion"
       },
       {
-        "sku": "TAURUS NEGRO-AZUL-1",
-        "unidades": 23,
-        "ventas": 3197700.0,
-        "title": "GAFAS DE SOL MARFIL TAURUS NEGRO AZUL"
-      },
-      {
         "sku": "TOUS BLANCO-1",
         "unidades": 23,
         "ventas": 3217700.0,
         "title": "GAFAS DE SOL MARFIL TOUS BLANCO"
+      },
+      {
+        "sku": "TAURUS NEGRO-AZUL-1",
+        "unidades": 22,
+        "ventas": 3057800.0,
+        "title": "GAFAS DE SOL MARFIL TAURUS NEGRO AZUL"
       },
       {
         "sku": "VENUS NEGRO MATE-1",
@@ -284,8 +284,8 @@
     "canales": [
       {
         "canal": "shopify_draft_order",
-        "ordenes": 959,
-        "ventas_brutas": 179493600.0
+        "ordenes": 958,
+        "ventas_brutas": 179213800.0
       },
       {
         "canal": "5690175",
@@ -306,8 +306,8 @@
     "codigos_descuento": [
       {
         "codigo": "Descuento personalizado",
-        "usos": 381,
-        "monto": 18489850.0
+        "usos": 380,
+        "monto": 18359950.0
       },
       {
         "codigo": "CUSTOM DISCOUNT",
@@ -9827,18 +9827,18 @@
       "digital_gastos_var": 0
     },
     "2026-10-15": {
-      "envia_ventas": 1326900.0,
-      "envia_ordenes": 6,
-      "envia_unidades": 11,
-      "envia_costo_envio": 89890.0,
-      "digital_ventas_netas": 1077000.0,
-      "digital_descuentos": 249900.0,
-      "digital_cod_neto": 777300.0,
+      "envia_ventas": 1047100.0,
+      "envia_ordenes": 5,
+      "envia_unidades": 9,
+      "envia_costo_envio": 75000.0,
+      "digital_ventas_netas": 927100.0,
+      "digital_descuentos": 120000.0,
+      "digital_cod_neto": 627400.0,
       "digital_prepago_neto": 299700.0,
-      "digital_cod_ordenes": 4,
+      "digital_cod_ordenes": 3,
       "digital_prepago_ordenes": 2,
-      "envia_ventas_raw": 539600.0,
-      "envia_ordenes_raw": 6,
+      "envia_ventas_raw": 259800.0,
+      "envia_ordenes_raw": 5,
       "meta_gasto": 0,
       "meli_ventas_brutas": 0,
       "meli_ventas_netas": 0,
@@ -11687,6 +11687,39 @@
       "digital_prepago_ordenes": 0,
       "envia_ventas_raw": 1418800.0,
       "envia_ordenes_raw": 15,
+      "meta_gasto": 0,
+      "meli_ventas_brutas": 0,
+      "meli_ventas_netas": 0,
+      "meli_comisiones": 0,
+      "meli_ordenes": 0,
+      "meli_unidades": 0,
+      "amazon_ventas_brutas": 0,
+      "amazon_ordenes": 0,
+      "amazon_unidades": 0,
+      "pos_caracoli_ventas": 0,
+      "pos_caracoli_unidades": 0,
+      "pos_caracoli_gastos": 0,
+      "pos_titan_plaza_ventas": 0,
+      "pos_titan_plaza_unidades": 0,
+      "pos_titan_plaza_gastos": 0,
+      "pos_fundadores_ventas": 0,
+      "pos_fundadores_unidades": 0,
+      "pos_fundadores_gastos": 0,
+      "digital_gastos_var": 0
+    },
+    "2026-12-11": {
+      "envia_ventas": 999200.0,
+      "envia_ordenes": 10,
+      "envia_unidades": 10,
+      "envia_costo_envio": 169540.0,
+      "digital_ventas_netas": 999200.0,
+      "digital_descuentos": 0,
+      "digital_cod_neto": 0,
+      "digital_prepago_neto": 0,
+      "digital_cod_ordenes": 0,
+      "digital_prepago_ordenes": 0,
+      "envia_ventas_raw": 999200.0,
+      "envia_ordenes_raw": 10,
       "meta_gasto": 0,
       "meli_ventas_brutas": 0,
       "meli_ventas_netas": 0,

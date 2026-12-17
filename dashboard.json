@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T15:13:28.211793-05:00",
+  "updated_at": "2026-12-17T17:40:47.292672-05:00",
   "errors": {
-    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=A5eEMrvQkeh6JC6tPIcecsQ]",
+    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=A8eGZP5pW3fyt1OuQcx1NxE]",
     "meli": "Meli refresh fallo 400: invalid_grant — Error validating grant. Your authorization code or refresh token may be expired or it was already used",
     "amazon": "Amazon Orders API: [{'code': 'Unauthorized', 'message': 'Access to requested resource is denied.', 'details': 'The LWA secret token you provided has expired.'}]"
   },
   "config": {
     "costo_unitario_gafa": 30000.0,
-    "pct_devoluciones": 0.06025628600681372,
+    "pct_devoluciones": 0.06006632883989664,
     "ventas_fuente_primaria": "shopify"
   },
   "devoluciones": {
     "monto_ytd": 16946300,
     "ordenes_ytd": 167,
-    "tasa_por_monto": 0.0603,
-    "tasa_por_ordenes": 0.0746
+    "tasa_por_monto": 0.0601,
+    "tasa_por_ordenes": 0.0744
   },
   "shopify": {
     "ventas_brutas_ytd": 256168400,
@@ -41,19 +41,19 @@
       "monto": 0
     },
     "no_despachadas": {
-      "ordenes": 802,
-      "monto": 113437948,
-      "tasa": 0.3467,
+      "ordenes": 809,
+      "monto": 114447248,
+      "tasa": 0.3487,
       "por_canal": [
         {
           "canal": "431735767041",
-          "ordenes": 446,
-          "monto": 63634848.0
+          "ordenes": 451,
+          "monto": 64404348.0
         },
         {
           "canal": "5690175",
-          "ordenes": 193,
-          "monto": 24943500.0
+          "ordenes": 195,
+          "monto": 25183300.0
         },
         {
           "canal": "shopify_draft_order",
@@ -11906,18 +11906,18 @@
       "digital_gastos_var": 0
     },
     "2026-12-17": {
-      "envia_ventas": 1268900.0,
-      "envia_ordenes": 11,
-      "envia_unidades": 11,
-      "envia_costo_envio": 163630.0,
-      "digital_ventas_netas": 1268900.0,
+      "envia_ventas": 2158300.0,
+      "envia_ordenes": 17,
+      "envia_unidades": 17,
+      "envia_costo_envio": 240740.0,
+      "digital_ventas_netas": 2158300.0,
       "digital_descuentos": 0,
       "digital_cod_neto": 0,
       "digital_prepago_neto": 0,
       "digital_cod_ordenes": 0,
       "digital_prepago_ordenes": 0,
-      "envia_ventas_raw": 1268900.0,
-      "envia_ordenes_raw": 11,
+      "envia_ventas_raw": 2158300.0,
+      "envia_ordenes_raw": 17,
       "meta_gasto": 0,
       "meli_ventas_brutas": 0,
       "meli_ventas_netas": 0,

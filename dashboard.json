@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-20T17:10:29.315622-05:00",
+  "updated_at": "2026-12-21T16:31:17.139104-05:00",
   "errors": {
-    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=AxtbPMS1D0F13HNjzoRWJZF]",
+    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=ACUr5rueRIIoewxrojG91kC]",
     "meli": "Meli refresh fallo 400: invalid_grant — Error validating grant. Your authorization code or refresh token may be expired or it was already used",
     "amazon": "Amazon Orders API: [{'code': 'Unauthorized', 'message': 'Access to requested resource is denied.', 'details': 'The LWA secret token you provided has expired.'}]"
   },
   "config": {
     "costo_unitario_gafa": 30000.0,
-    "pct_devoluciones": 0.060795230511765525,
+    "pct_devoluciones": 0.06013240200350508,
     "ventas_fuente_primaria": "shopify"
   },
   "devoluciones": {
     "monto_ytd": 17336000,
     "ordenes_ytd": 170,
-    "tasa_por_monto": 0.0608,
-    "tasa_por_ordenes": 0.075
+    "tasa_por_monto": 0.0601,
+    "tasa_por_ordenes": 0.0741
   },
   "shopify": {
     "ventas_brutas_ytd": 256168400,
@@ -41,19 +41,19 @@
       "monto": 0
     },
     "no_despachadas": {
-      "ordenes": 837,
-      "monto": 118090048,
-      "tasa": 0.3565,
+      "ordenes": 862,
+      "monto": 121097548,
+      "tasa": 0.3633,
       "por_canal": [
         {
           "canal": "431735767041",
-          "ordenes": 472,
-          "monto": 67192048.0
+          "ordenes": 495,
+          "monto": 69959748.0
         },
         {
           "canal": "5690175",
-          "ordenes": 200,
-          "monto": 25798600.0
+          "ordenes": 202,
+          "monto": 26038400.0
         },
         {
           "canal": "shopify_draft_order",
@@ -11970,6 +11970,39 @@
       "pos_fundadores_unidades": 0,
       "pos_fundadores_gastos": 0,
       "digital_gastos_var": 0
+    },
+    "2026-12-21": {
+      "envia_ventas": 3143200.0,
+      "envia_ordenes": 26,
+      "envia_unidades": 26,
+      "envia_costo_envio": 384090.0,
+      "digital_ventas_netas": 3143200.0,
+      "digital_descuentos": 0,
+      "digital_cod_neto": 0,
+      "digital_prepago_neto": 0,
+      "digital_cod_ordenes": 0,
+      "digital_prepago_ordenes": 0,
+      "envia_ventas_raw": 3143200.0,
+      "envia_ordenes_raw": 26,
+      "meta_gasto": 0,
+      "meli_ventas_brutas": 0,
+      "meli_ventas_netas": 0,
+      "meli_comisiones": 0,
+      "meli_ordenes": 0,
+      "meli_unidades": 0,
+      "amazon_ventas_brutas": 0,
+      "amazon_ordenes": 0,
+      "amazon_unidades": 0,
+      "pos_caracoli_ventas": 0,
+      "pos_caracoli_unidades": 0,
+      "pos_caracoli_gastos": 0,
+      "pos_titan_plaza_ventas": 0,
+      "pos_titan_plaza_unidades": 0,
+      "pos_titan_plaza_gastos": 0,
+      "pos_fundadores_ventas": 0,
+      "pos_fundadores_unidades": 0,
+      "pos_fundadores_gastos": 0,
+      "digital_gastos_var": 0
     }
   },
   "guffo": null,
@@ -12684,16 +12717,17 @@
       ]
     },
     "layer2_money_pages": {
-      "pending_proposals_total": 80,
+      "pending_proposals_total": 264,
       "pending_by_type": {
-        "linkless_mention_outreach": 75,
+        "linkless_mention_outreach": 244,
+        "geo_outreach_target": 15,
         "money_page_meta": 5
       },
-      "audited_at": "2026-12-14T21:56:37Z",
+      "audited_at": "2026-12-21T12:32:38Z",
       "summary": {
         "pages_audited": 6,
-        "avg_score": 80.0,
-        "issues_total": 3,
+        "avg_score": 79.2,
+        "issues_total": 4,
         "not_found": 1
       },
       "worst_pages": [
@@ -12707,73 +12741,80 @@
           "current": {
             "title": "Monturas para Gafas Hombre | Marfil Colombia",
             "page_title": "MARCOS HOMBRE",
-            "meta_description": "Monturas para gafas de hombre en metal y acetato. UV400, garantía 3 meses, envío rápido a Colombia. ¡Compra hoy!",
+            "meta_description": "Monturas para gafas de hombre en metal y acetato. UV400, garantía 3 meses, envío rápido. ¡Compra hoy!",
             "body_html": "<h2>Monturas para gafas de hombre que combinan estilo y protección</h2><p>En Marfil Colombia entendemos que las monturas para gafas de hombre no son solo un accesorio funcional. Buscamos frames que protejan tus ojos mientras definen tu imagen personal. Por eso seleccionamos diseños en acetato y metal que se adaptan a diferentes formas de cara y estilos de vida, desde lo minimalista hasta lo más atrevido.</p><p>Nuestras monturas para gafas de hombre cuentan con certificación UV400 y opciones polarizadas para reducir reflejos y fatiga visual. Sabemos que pasás horas frente a pantallas o bajo el sol intenso colombiano. Cada frame está pensado para durar: materiales resistentes, ajustes precisos y acabados que mantienen su aspecto con el tiempo.</p><p>Elegir la montura correcta es cuestión de encontrar el balance entre comodidad, protección y personalidad. Nuestro catálogo responde a las tendencias actuales sin sacrificar funcionalidad: acetato de calidad, metales hipoalergénicos y geometrías que favorecen.</p><ul>\n<li>Protección UV400 certificada en todos los modelos</li>\n<li>Lentes polarizados disponibles para eliminar reflejos</li>\n<li>Diseños en acetato y metal para diferentes estilos</li>\n<li>Garantía y cambios sin costo en los primeros 30 días</li>\n<li>Envío rápido a toda Colombia con empaque seguro</li>\n<li>Asesoría de medidas para el ajuste perfecto</li>\n</ul><h3>Encuentra tu montura ideal hoy</h3><p>Navega nuestro catálogo de monturas para gafas de hombre y descargá nuestra guía de selección. Si tenés dudas sobre qué material o diseño se adapta mejor a tu rostro, nuestro equipo está disponible por chat o WhatsApp.</p>",
             "body_word_count": 238
           },
           "crawl_signals": null,
           "serp": {
             "top_titles": [
-              "MONTURA – Venta de gafas Bogota",
-              "Montura de Hombre Ideal para gafas formuladas o solo ...",
-              "Shopee Colombia | Ofertas Populares, los Mejores Precios",
-              "Monturas para hombre, diferentes estilos y colores ...",
-              "Shopee Colombia | Ofertas Populares, los Mejores Precios",
-              "TENDENCIAS EN MONTURAS PARA HOMBRES",
-              "Aprende a lucir más Atractivo eligiendo Monturas de ...",
-              "Montura 3 Piezas De Calidad + Accesorios Y Envio",
-              "Monturas de gafas para hombre: estilos y materiales",
-              "MONTURAS PARA HOMBRE EN TODOS LOS ESTILOS ..."
+              "️ Gafas Oftálmicas para Hombres con Personalidad",
+              "Monturas de Gafas Hombre",
+              "Gafas para Hombre ¡Compra tu par hoy mismo!",
+              "Gafas formuladas para hombre",
+              "Catálogo de Monturas de Gafas para Hombre",
+              "Monturas Gafas Hombre",
+              "Mejor Marcos de Gafas para Hombre",
+              "Gafas Formuladas para hombre | Bogotá - Medellin - FOLKS",
+              "Monturas Gafas Hombre Elegantes",
+              "Monturas de Gafas para Hombre Modernas"
             ],
             "top_descriptions": [
-              "Gafas Lentes Monturas Hombre MONTURA UNISEX $650,000 ; Gafas Lentes Monturas Hombre MONTURAS LENTES $290,000; Gafas Sol Deportivas MONTURA S11111 $480,000 ...",
-              "15/01/2021 — Tenemos más de 1000 referencias en monturas! Aprovecha nuestros descuentos del 20%, 30% y hasta el 40%, todas con garantía Horarios de ...",
-              "Please enable JavaScript on your browser.",
-              "9/04/2024 — Monturas para hombre, diferentes estilos y colores, acercate y conoce mucho más... #Opticas #Optica #Gafas #GafasDeSol #Monturas #Monturas.",
-              "Please enable JavaScript on your browser.",
-              "29/11/2018 — Monturas aviador: Este diseño atemporal, que evoca el espíritu de acción y estilo, ahora elaborados en materiales nuevos más duraderos, con ...",
-              "Al elegir las monturas de gafas para hombre, ten en cuenta el color de tu cabello. Es decir, si eres rubio te recomendamos tonos oscuros que contraste con el ...",
-              "Descripción. MONTURA DE LUJO Y ALTA CALIDAD EN ACERO INOXIDABLE / 3 PIEZAS / DE CABALLERO. NOSOTROS TAMBIEN FABRICAMOS TODO TIPO DE LENTES INCLUYEN ...",
-              "30/09/2026 — Guía para elegir monturas de gafas para hombre: estilos, acetato o titanio, talla, color y modelos de autor de Masahiro Maruyama, ...",
-              "25/10/2021 — Nueva coleccion de monturas. Pregunta por nuestra promociones de MONTURA + LENTES Whatsapp 3192193337. Bogota, Olaya. July 7, 2023."
+              "Explora una selección de gafas para hombre con diseños clásicos, modernos y deportivos. Encuentra monturas que combinan funcionalidad, comodidad y estilo para ...",
+              "Monturas de Gafas Hombre ; Arise Collective Tellie · Tellie. $459,195 ; SmartBuy Collection Noam · Noam. $215,675 ; Arise Collective Opulence · Opulence. $459,195.",
+              "Para ti tenemos diferentes tipos de monturas como aviador, rectangulares, ovaladas entre otras. Ver más. Estilos de gafas para hombre. En nuestra tienda ...",
+              "Contamos con una gran variedad de diseños y los mejores estilos en monturas para lentes formulados de hombre. ¡Pídela con tu fórmula y renueva tu estilo con ...",
+              "Monturas para Hombres. Compra acá tus Gafas. Diseños clásicos y modernos para Hombres. Disfruta de diseños llenos de estilo y practicidad. MONTURA50.",
+              "Monturas gafas hombre · Descubre qué gafas llevar según la forma de tu cara | Tipos de cara hombre, · 28.79€ 19% de DESCUENTO|BETSION Montura de gafas de titanio ...",
+              "Descubre el mejor Marcos de Gafas para Hombre en Los más vendidos. Encuentra los 100 artículos más populares en Amazon Ropa, Zapatos y Joyería Los más ...",
+              "Gafas formuladas diseñadas en Bogot á, hechas en acetato de alta calidad. Desde $250.000 lentes con formula incluidos.",
+              "Las monturas de gafas elegantes para hombre son una excelente opción para aquellos que buscan un estilo sofisticado y refinado. Estas monturas suelen estar ...",
+              "19/10/2026 — Las monturas metálicas actuales usan aleaciones ligeras (titanio, aluminio, acero quirúrgico) que reducen peso significativamente. Los diseños ..."
             ],
             "common_patterns": {
               "year_in_title": 0,
-              "geo_modifier_in_title": 7
+              "geo_modifier_in_title": 4
             },
             "paa": [
               {
-                "question": "¿Cuál es el mejor material para monturas de gafas?",
+                "question": "¿Qué tipos de monturas de gafas hay para hombres?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cuáles son las tendencias en monturas de lentes para hombres en 2026?",
+                "question": "¿Cuánto cuesta una montura de lentes para hombre?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Qué lentes puedo usar si tengo glaucoma?",
+                "question": "¿Qué monturas de gafas son tendencia en 2026?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cuáles son las 5 mejores marcas de lentes?",
+                "question": "¿Qué tipo de montura debo usar según mi rostro?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Qué monturas de lentes son mejores?",
+                "question": "¿Qué tipo de gafas rejuvenecen?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               }
             ],
-            "related_searches": [],
+            "related_searches": [
+              "Monturas de gafas para hombre modernas",
+              "Monturas de gafas para hombre según rostro",
+              "Monturas de gafas para hombre elegantes",
+              "Monturas de gafas para Hombre deportivas",
+              "Monturas de gafas para hombre económicas",
+              "Las mejores monturas de gafas para hombre"
+            ],
             "featured_snippet": null
           },
           "score": 90.0,
@@ -12798,56 +12839,60 @@
           "crawl_signals": null,
           "serp": {
             "top_titles": [
-              "Gafas de moda para mujer",
-              "https://www.mariohernandez.com.co/Mujer/Accesorios...",
-              "https://supermarkas.com.co/product-tag/gafas-de-sol/",
-              "https://www.ela.com.co/gafas/complementos?map=ft,c...",
-              "https://www.mercadolibre.com.co/registration?confi...",
-              "Gafas de sol en Cali",
-              "Gafas de moda para mujer",
-              "Gafas de sol para dama",
-              "Moda Gafas de mujer",
-              "Gafas de moda para mujer"
+              "Gafas de sol para mujer - Falabella",
+              "Gafas de Sol para Mujeres con Estilo",
+              "Compra hoy las Gafas de Sol para Mujer",
+              "Gafas Para Mujer | Solo en Patprimo",
+              "Gafas de Sol para Mujer | Diseño y Protección UV 400 | Totto",
+              "Gafas de Sol para Mujer Originales",
+              "Gafas de sol para mujer | Calidad que cuida tus ojos",
+              "Gafas de sol: Protección y estilo a $149.900",
+              "Mejor Lentes de Sol para Mujer",
+              "Gafas"
             ],
             "top_descriptions": [
-              "... Estilo. Casual. Vintage. Bohemio. Fiesta. Tipo. Gafas con Montura Completa. Sin marco. De Una Pieza. Gafas de sol de media montura. Adornos. Tipo de Estampado.",
-              "Nuestras colecciones incluyen gafas de sol deportivas, perfectas para quienes buscan estilo y resistencia, además de monturas ligeras y cómodas. Disponemos de ...",
-              "Descuentos especiales en tu primer pedido.Comprar Gafas de moda para mujer online. SHEIN ofrece Gafas de moda para mujer y mucho más, para que no le falte ...",
-              "Eleva tu estilo urbano con las gafas de sol para dama de Monastery, un accesorio de lujo que define la sofisticación contemporánea.",
-              "Descuentos especiales en tu primer pedido.Comprar Gafas de mujer online. SHEIN ofrece Gafas de mujer y mucho más, para que no le falte de nada a tu armario.",
-              "... Estilo. Casual. Vintage. Bohemio. Fiesta. Tipo. Gafas con Montura Completa. Sin marco. De Una Pieza. Gafas de sol de media montura. Adornos. Tipo de Estampado."
+              "Ofrece siluetas reconocibles como aviador, redondas y rectangulares, con opciones de monturas metálicas y acabados tipo acetato. Quienes prefieren diseños ...",
+              "Encuentra gafas de sol para mujeres que combinan moda, comodidad y protección visual. Explora diseños únicos y elige tu favorito.",
+              "Ingresa aquí y compra en línea las Gafas de Sol para Mujeres, descubre la gran variedad y modelos que tenemos para complementar tu estilo. Ópticas Lafam.",
+              "Las gafas para mujer de Patprimo son lindas y funcionales. Gafas de sol que te protegen y complementan tu look con sus diseños a la moda.",
+              "Todos nuestros modelos cuentan con filtro UV 400, garantizando una protección óptima contra los dañinos rayos solares. Además, la montura de gafas está ...",
+              "Gafas de sol para mujer : Ray-Ban, Versace, YSL, Michael Kors, Gucci y más. Envío gratis desde $150.000 y 3 cuotas sin interés. 100% originales.",
+              "Las gafas de sol para mujer que encuentras en Santa Lucía protegen tus ojos de los rayos UV y resaltan tu estilo con sus diseños en tendencia. ¡Ingresa!",
+              "Colección: Gafas de sol: Protección y estilo a $149.900 · GAFAS DE SOL PARA HOMBRE Y MUJER INVICTA · Calidad y Confort en Cada Par · Conoce a.",
+              "KUGUAOK Gafas de sol retro ovaladas para mujeres diseño de los 90, lentes pequeños de ojo de gato, protección UV, moderno estilo Y2k, tonos estrechos | 3/4pcs ...",
+              "Lentes De Sol Mujer Tommy Hilfiger Outlook X62204. -58%. Tommy Hilfiger. Lentes De Sol Mujer Tommy Hilfiger Outlook X62204. $169.900 $399.900 · GAFAS TOMMY ..."
             ],
             "common_patterns": {
               "year_in_title": 0,
-              "geo_modifier_in_title": 4
+              "geo_modifier_in_title": 5
             },
             "paa": [
               {
-                "question": "¿Cómo saber si tus gafas de sol son buenas?",
+                "question": "¿Cuál es la mejor marca de gafas de sol para mujer?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Dónde puedo comprar gafas de sol baratas?",
+                "question": "¿Qué gafas de sol de mujer están de moda?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cuáles son los 4 tipos de lentes?",
+                "question": "¿Cuáles son las mejores marcas de gafas de sol para mujeres?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Qué gafas de sol lleva María Pombo?",
+                "question": "¿Dónde puedo encontrar gafas de sol buenas, bonitas y baratas?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Qué lentes de sol están de moda en 2026?",
+                "question": "¿Cómo saber si unas gafas de sol son de calidad?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
@@ -12878,33 +12923,65 @@
           "crawl_signals": null,
           "serp": {
             "top_titles": [
-              "Moda Gafas de Sol para Hombres",
-              "Gafas de Sol",
-              "Gafas Hombres | MercadoLibre 📦",
-              "Moda Gafas de sol para hombre",
-              "Gafas de Sol para Hombre",
-              "Gafas y Accesorios Gafas de Sol Usado - Mercado Libre",
-              "Gafas y Accesorios Gafas de Sol Nuevo en Bogotá D.C.",
-              "Gafas de Sol de Diseño Negro para Hombres",
-              "Moda Gafas de Sol para Hombres",
-              "Moda Gafas de Sol para Hombres"
+              "Gafas de Sol para Hombre hasta 25% dto En Navidad",
+              "Gafas de Sol para Hombres con Personalidad 🕶️",
+              "Compra hoy las Gafas de Sol para Hombres",
+              "Marcas de Gafas de Sol Originales",
+              "Gafas de Sol para Hombre | Protección UV 400 - Totto",
+              "gafas de sol para hombre - Hawkers",
+              "Las mejores 70 ideas de GAFAS DE SOL PARA HOMBRE",
+              "Gafas de sol para hombre: marcas top y varios estilos",
+              "Gafas de sol: Protección y estilo a $149.900",
+              "Gafas De Sol Hombre"
             ],
             "top_descriptions": [
-              "Gafas de sol polarizadas de metal cuadradas estilo retro para hombres, decoración clásica y elegante para exterior, viajes, vacaciones en la playa, con ...",
-              "Envíos Gratis en el día ✓ Compre Gafas Hombres en cuotas sin interés! Conozca nuestras increíbles ofertas y promociones en millones de productos.",
-              "Descuentos especiales en tu primer pedido.Comprar Gafas de sol para hombre online. SHEIN ofrece Gafas de sol para hombre y mucho más, para que no le falte ...",
-              "Descubre gafas de sol para hombre con los últimos diseños y tecnología avanzada. Protección solar superior con un toque moderno y masculino.",
-              "Gafas De Sol Rectangulares UV400 Polarizadas Unisex - ALLOY. Gafas de Sol con proteccion UV400 Unisex con armazón de ALLOY y lentes de policarbonato. Diseo ...",
-              "Gafas De Sol Ray-ban Wayfarer Ease Ii Rb4340 con marco negro. Gafas de sol Ray Ban con protección UV, marco negro y lente verde en formato cuadrado; se muestran ...",
-              "Gafas de sol rectangulares PRADA para hombre con marco negro lentes tintadas negras con estuche · Gafas de sol Ray-Ban Chromance 3721CH 9144/A1 (Talla 59-17.",
-              "Descuentos especiales en tu primer pedido.Comprar Gafas de Sol para Hombres online. SHEIN ofrece Gafas de Sol para Hombres y mucho más, para que no le falte ...",
-              "Gafas de sol de aviador de plástico retro unisex, estilo clásico para exteriores, viajes, playa, uso casual, conducción, con protección UV. #8 Más vendidos."
+              "Montura curva y ajuste cercano al rostro, generalmente elaborada con materiales ligeros que combinan con ropa deportiva y prendas técnicas. Actividades al aire ...",
+              "Explora gafas de sol para hombres con carácter, diseño moderno y protección UV. Compra fácil y segura en Ópticas GMO.",
+              "Ingresa aquí y compra en línea las Gafas de Sol para Hombre !, conoce toda la variedad y modelos que tenemos para lucir un estilo impactante. Ópticas Lafam.",
+              "Todas las marcas de gafas de sol originales : Ray-Ban, Oakley, Versace, Gucci, Saint Laurent y más. Envío gratis desde $150.000 y 3 cuotas sin interés.",
+              "Encuentra las mejores gafas de sol para hombre con UV 400 y tecnología polarizada. Diseño y comodidad al mejor precio. ¡Compra hoy mismo!",
+              "Compra tus gafas de sol Hawkers para hombre. Las últimas tendencias en gafas de sol cuadradas, redondas, con ojos de gato y estilo deportivo o más fashion.",
+              "16 ene. 2019 - Explora el tablero de Ruben \"GAFAS DE SOL PARA HOMBRE\" en Pinterest. Ver más ideas sobre lentes de sol hombre, gafas para hombre, gafas de ...",
+              "Descubre gafas de sol para hombre: diseño redondo, cuadrado y aviador. Marcas premium como Oakley, Ray-Ban y TH. Protege tus ojos con estilo en Dafiti.",
+              "Colección: Gafas de sol: Protección y estilo a $149.900 · GAFAS DE SOL PARA HOMBRE Y MUJER INVICTA · Calidad y Confort en Cada Par · Conoce a.",
+              "Las gafas de sol de hombre son un accesorio diseñado para ayudar a reducir la exposición directa a la luz solar mientras complementan la apariencia personal."
             ],
             "common_patterns": {
               "year_in_title": 0,
-              "geo_modifier_in_title": 7
+              "geo_modifier_in_title": 6
             },
-            "paa": [],
+            "paa": [
+              {
+                "question": "¿Cuáles son las mejores gafas de sol para hombres?",
+                "expanded_url": "",
+                "expanded_title": "",
+                "expanded_text": ""
+              },
+              {
+                "question": "¿Cuál es la mejor marca de gafas de sol para hombre?",
+                "expanded_url": "",
+                "expanded_title": "",
+                "expanded_text": ""
+              },
+              {
+                "question": "¿Qué gafas de sol están de moda hombre?",
+                "expanded_url": "",
+                "expanded_title": "",
+                "expanded_text": ""
+              },
+              {
+                "question": "¿Cuáles son las 10 mejores marcas de gafas de sol para hombre?",
+                "expanded_url": "",
+                "expanded_title": "",
+                "expanded_text": ""
+              },
+              {
+                "question": "¿Cómo saber si unas gafas de sol son de calidad?",
+                "expanded_url": "",
+                "expanded_title": "",
+                "expanded_text": ""
+              }
+            ],
             "related_searches": [],
             "featured_snippet": null
           },
@@ -12923,67 +13000,67 @@
           "current": {
             "title": "Monturas de Gafas Mujer UV400 | Marfil Colombia",
             "page_title": "Marcos Mujer",
-            "meta_description": "Monturas de gafas mujer UV400 polarizadas. Envío express, garantía 3 meses y estuche incluido. Diseños colombianos premium.",
+            "meta_description": "Monturas gafas mujer UV400 polarizadas. Garantía 3 meses, estuche incluido y envío express. Diseños colombianos premium.",
             "body_html": "<h2>Monturas de Gafas Mujer que Protegen y Transforman tu Rostro</h2><p>En Marfil Colombia sabemos que las monturas de gafas mujer no son solo un accesorio: son la primera línea de defensa contra los rayos UV y el reflejo de tu personalidad. Nuestras colecciones combinan diseños modernos con tecnología polarizada UV400, porque proteger tu vista no significa sacrificar estilo. Cada montura está pensada para adaptarse a diferentes formas de rostro y preferencias, desde líneas geométricas hasta estilos cat eye y redondos que marcan tendencia.</p><p>Las tendencias de monturas para 2026 apuntan a la versatilidad: marcos que funcionan tanto en ambientes urbanos como en días de playa. Nuestras monturas de gafas mujer con lentes polarizados reducen reflejos molestos, mejoran el contraste visual y protegen contra dañinos rayos solares. Además, contamos con garantía incluida en cada compra y envío seguro a todo el país, para que recibas tu par en perfecto estado.</p><p>Elegir la montura ideal según tu tipo de rostro es más sencillo cuando tienes opciones variadas. Nuestro catálogo ofrece referencias en diferentes materiales, colores y formas, pensadas especialmente para mujeres que buscan calidad colombiana sin comprometer su comodidad diaria ni su protección visual.</p><ul>\n<li>Lentes polarizados que reducen reflejos y fatiga visual</li>\n<li>Protección UV400 contra radiación solar directa</li>\n<li>Diseños en tendencia: cat eye, redondos y geométricos</li>\n<li>Adaptables a diferentes formas y tamaños de rostro</li>\n<li>Garantía incluida en cada compra</li>\n<li>Envío seguro y rápido a nivel nacional</li>\n</ul><h3>Encuentra Tu Montura Perfecta Hoy</h3><p>No esperes a dañar tu vista. Navega nuestras colecciones de monturas de gafas mujer y elige el par que refleje quién eres, mientras proteges tus ojos con tecnología polarizada de verdad.</p>",
             "body_word_count": 270
           },
           "crawl_signals": null,
           "serp": {
             "top_titles": [
-              "Montura de Gafas Mujer Martina",
-              "Montura de Gafas Mujer Yasmine",
-              "Montura De Gafas Mujer Abril",
-              "Montura De Gafas Mujer Celeste",
-              "Monturas de Gafas para Mujer de Marca: Guía Completa",
-              "Montura de Gafas Mujer Bernice",
-              "Montura De Gafas Mujer Paz",
-              "Montura de Gafas Mujer Emilie",
-              "Montura De Gafas Mujer Alina",
-              "Montura De Gafas Mujer Indra"
+              "Catálogo de Monturas de Gafas para Mujer",
+              "Gafas Oftálmicas para Mujeres con Estilo",
+              "Monturas de gafas para mujer de moda",
+              "Gafas para Mujer ¡Compra tu par hoy mismo!",
+              "Monturas de Gafas Mujer",
+              "Las mejores 47 ideas de Monturas gafas mujer",
+              "Monturas Colombia (@monturas_colombia)",
+              "Gafas de Moda y Estilos que Rejuvenecen",
+              "Gafas oftálmicas para mujer En Navidad 🎁 - Falabella",
+              "Monturas ópticas de lujo para mujer"
             ],
             "top_descriptions": [
-              "¿Quiénes somos? Montura de Gafas Mujer Martina. Montura de Gafas Mujer Martina. Rosa. Precio de oferta $129.900,00 COP Precio habitual $165.000,00 COP. Agregar ...",
-              "Esta es la montura para un look perfecto Contiene Montura Metálica Paño de microfibra Estuche Garantía de 3 meses por defecto de fabricación, no aplica para ...",
-              "Contiene Montura TR90 Paño de microfibra Estuche Garantía de 3 meses por defecto de fabricación, no aplica para daños causados por mal uso Si quieres una ...",
-              "Contiene Montura acetato Paño de microfibra Estuche Garantía de 3 meses por defecto de fabricación, no aplica para daños causados por mal uso Si quieres una ...",
-              "18/10/2026 — Descubre cómo elegir las mejores monturas de gafas para mujer de marca. Guía completa sobre materiales, estilos y dónde comprar en Colombia.",
-              "Delicadeza y comodidad son las características de esta montura Montura Metálica Paño de microfibra Estuche Si quieres una asesoría personalizada, ...",
-              "Contiene Montura tr90 Paño de microfibra Estuche Garantía de 3 meses por defecto de fabricación, no aplica para daños causados por mal uso Si quieres una ...",
-              "Envío calculado en el pago. Delicadeza y comodidad son las características de esta montura. Montura Nice; Paño de microfibra; Estuche. Si quieres una asesoría ...",
-              "Contiene Montura metal Paño de microfibra Estuche Garantía de 3 meses por defecto de fabricación, no aplica para daños causados por mal uso Si quieres una ...",
-              "Contiene Montura acetato sobre-lente Paño de microfibra Estuche Garantía de 3 meses por defecto de fabricación, no aplica para daños causados ​​por mal uso ..."
+              "Monturas y Gafas para Mujeres. Monturas para mujer en Colombia. Elige tu referencia y arma tus gafas según tu fórmula. MONTURA50. 50 % en monturas del ...",
+              "Las monturas cat eye, redondas, geométricas y transparentes se encuentran entre las opciones más populares. ¿Cómo elegir gafas según la forma del rostro? Las ...",
+              "Nuestras gafas modernas para mujer son puro estilo. Desde atrevidos cat-eye hasta elegantes formas redondeadas, cuadradas, ovaladas o en el que prefieras, cada ...",
+              "Las mejores Gafas para mujer están aquí. Conoce las colecciones, marcas y diseños que tenemos para ti. Contamos con grandes precios y descuentos para ti.",
+              "Encuentra los mejores precios de gafas graduadas en línea solo en Gafasworld. Ofrecemos grandes descuentos. Entrega rápida y pago seguro.",
+              "8 oct. 2024 - Explora el tablero de Deissy \"Monturas gafas mujer\" en Pinterest. Ver más ideas sobre monturas gafas mujer, lentes modernos para mujer, ...",
+              "✨ Diseño geométrico que destaca. ✨ Acabados dorados llenos de estilo. Un clásico reinventado para acompañar tus mejores looks. Porque tu montura también ...",
+              "Si estás lista para lucir más moderna, chic y hasta más joven con tus gafas o espejuelos… este video es para ti!! Sabías que existen reglas ...",
+              "Gafas Bloqueadoras de Luz Azul con Filtro Rojo – Para Uso Nocturno y Mejor Descanso CRYSTALPor Movifit. $ 189.900. -32%. $ 279.900. Cupón 10%: GAFAS10.",
+              "La colección de gafas para mujer de Versace incluye monturas cat eye, cuadradas y rectangulares de las líneas Medusa Biggie y Greca, entre otras. Read more."
             ],
             "common_patterns": {
               "year_in_title": 0,
-              "geo_modifier_in_title": 2
+              "geo_modifier_in_title": 5
             },
             "paa": [
               {
-                "question": "¿Cuál es el mejor material para monturas de gafas?",
+                "question": "¿Cómo elegir la montura ideal según tu tipo de rostro?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cuáles son las mejores marcas de gafas para mujer?",
+                "question": "¿Qué monturas de gafas son tendencia en 2026?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cómo saber qué tipo de gafas le quedan a mi cara?",
+                "question": "¿Qué tipo de gafas te hacen ver más joven?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cuáles son las 10 mejores marcas de gafas de sol?",
+                "question": "¿Cómo elegir la montura de gafas para mujer?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
               },
               {
-                "question": "¿Cuál es la última moda en gafas de sol para mujer?",
+                "question": "¿Qué tipo de gafas rejuvenecen?",
                 "expanded_url": "",
                 "expanded_title": "",
                 "expanded_text": ""
@@ -12992,8 +13069,10 @@
             "related_searches": [],
             "featured_snippet": null
           },
-          "score": 100.0,
-          "issues": []
+          "score": 95.0,
+          "issues": [
+            "primary_keyword_missing_from_meta"
+          ]
         },
         {
           "url": "/collections/cuelga-gafas",

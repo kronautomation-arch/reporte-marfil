@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-22T15:06:15.559132-05:00",
+  "updated_at": "2026-12-22T15:41:11.011673-05:00",
   "errors": {
-    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=A6xb5pHvz0NLnd6FJbizqnG]",
+    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=A8giiCKU5SZASsqCWcavqzX]",
     "meli": "Meli refresh fallo 400: invalid_grant — Error validating grant. Your authorization code or refresh token may be expired or it was already used",
     "amazon": "Amazon Orders API: [{'code': 'Unauthorized', 'message': 'Access to requested resource is denied.', 'details': 'The LWA secret token you provided has expired.'}]"
   },
   "config": {
     "costo_unitario_gafa": 30000.0,
-    "pct_devoluciones": 0.059757616240770806,
+    "pct_devoluciones": 0.05934786105589222,
     "ventas_fuente_primaria": "shopify"
   },
   "devoluciones": {
-    "monto_ytd": 17485900,
-    "ordenes_ytd": 171,
-    "tasa_por_monto": 0.0598,
-    "tasa_por_ordenes": 0.0735
+    "monto_ytd": 17366000,
+    "ordenes_ytd": 170,
+    "tasa_por_monto": 0.0593,
+    "tasa_por_ordenes": 0.073
   },
   "shopify": {
     "ventas_brutas_ytd": 256168400,
@@ -11477,18 +11477,18 @@
       "digital_gastos_var": 0
     },
     "2026-12-04": {
-      "envia_ventas": 2965600.0,
-      "envia_ordenes": 23,
-      "envia_unidades": 23,
-      "envia_costo_envio": 329240.0,
-      "digital_ventas_netas": 2965600.0,
+      "envia_ventas": 3085500.0,
+      "envia_ordenes": 24,
+      "envia_unidades": 24,
+      "envia_costo_envio": 344130.0,
+      "digital_ventas_netas": 3085500.0,
       "digital_descuentos": 0,
       "digital_cod_neto": 0,
       "digital_prepago_neto": 0,
       "digital_cod_ordenes": 0,
       "digital_prepago_ordenes": 0,
-      "envia_ventas_raw": 2965600.0,
-      "envia_ordenes_raw": 23,
+      "envia_ventas_raw": 3085500.0,
+      "envia_ordenes_raw": 24,
       "meta_gasto": 0,
       "meli_ventas_brutas": 0,
       "meli_ventas_netas": 0,

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T19:23:40.106485-05:00",
+  "updated_at": "2026-12-28T21:13:25.085149-05:00",
   "errors": {
-    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=AhPlHMIh3oaNpDUdO31Eaw3]",
-    "meli": "Meli refresh fallo 403: <html>\n  <head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://http2.mlstatic.com/ui/navigation/2.3.5/mercadolibre/navigati",
+    "meta": "Meta API 400 en act_763051359490467/insights — OAuthException (code 190): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. [fbtrace_id=Aw3qXeEYAKCUvK8MhFZLj7K]",
+    "meli": "Meli refresh fallo 400: invalid_grant — Error validating grant. Your authorization code or refresh token may be expired or it was already used",
     "amazon": "Amazon Orders API: [{'code': 'Unauthorized', 'message': 'Access to requested resource is denied.', 'details': 'The LWA secret token you provided has expired.'}]"
   },
   "config": {
@@ -41,9 +41,9 @@
       "monto": 0
     },
     "no_despachadas": {
-      "ordenes": 988,
-      "monto": 138383647,
-      "tasa": 0.3954,
+      "ordenes": 989,
+      "monto": 138503547,
+      "tasa": 0.3956,
       "por_canal": [
         {
           "canal": "431735767041",
@@ -52,8 +52,8 @@
         },
         {
           "canal": "5690175",
-          "ordenes": 221,
-          "monto": 28340200.0
+          "ordenes": 222,
+          "monto": 28460100.0
         },
         {
           "canal": "web",
